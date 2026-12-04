@@ -9,7 +9,7 @@ An agent skill that designs any process, idea, or problem into an **ICM workspac
 ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can open any folder and see what state the system is in.
 
 - Paper: [Interpretable Context Methodology: Folder Structure as Agent Architecture](https://arxiv.org/abs/2603.16021) (Van Clief & McDermott)
-- Lauren Tab Software Factory Design [needs to be added to future versions of this doc where appropriate] 
+- **Lauren Tan** Best Principles* | Akin to Software Factory Design [needs to be added to future versions of this doc where appropriate] 
 - Community: [Clief Notes](https://www.skool.com/cliefnotes)
 
 ## What it does
