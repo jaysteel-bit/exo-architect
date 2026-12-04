@@ -1,10 +1,15 @@
-# exo-icm-architect-fork
+## exo-icm-architect-fork
+
+# Exo ICM Architect v0.1.0
+
+<p><strong> Note:</strong> This needs to grow as it fits our company "Exo" </p>
 
 An agent skill that designs any process, idea, or problem into an **ICM workspace** (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open [Agent Skills](https://agentskills.io) format, so it works in any agent that reads `SKILL.md` (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to.
 
 ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can open any folder and see what state the system is in.
 
 - Paper: [Interpretable Context Methodology: Folder Structure as Agent Architecture](https://arxiv.org/abs/2603.16021) (Van Clief & McDermott)
+- Lauren Tab Software Factory Design [needs to be added to future versions of this doc where appropriate] 
 - Community: [Clief Notes](https://www.skool.com/cliefnotes)
 
 ## What it does
@@ -22,9 +27,9 @@ The workspaces it builds are plain folders and markdown with `AGENTS.md` as the 
 
 ## Install
 
-Keep the folder named `icm-architect`: a skill's name must match its folder.
+Keep the folder named `exo-icm-architect`: a skill's name must match its folder.
 
-| Agent | Put the `icm-architect/` folder in |
+| Agent | Put the `exo-icm-architect/` folder in |
 |---|---|
 | Codex | `~/.agents/skills/` (all projects) or `.agents/skills/` in a repo |
 | Gemini CLI | `~/.gemini/skills/` or `~/.agents/skills/`, or install it with `gemini skills install` and this repo's Git URL |
@@ -36,7 +41,8 @@ Keep the folder named `icm-architect`: a skill's name must match its folder.
 
 One copy in `~/.agents/skills/` serves Codex and Gemini CLI, and Hermes can be pointed at it.
 
-Then ask your agent to "ICM this", "structure this for agents", or "build me a workspace for X".
+Then ask your agent to "ICM this", "structure this for agents", or "build me a exo-icm-workspace/exo-icm/icm for X" or similar.
+*X could = ***almost* anything** that is appropriate | exo-icm for a task -or- exo-icm for a department -or- exo-icm for media/video-post-production workflow -or- exo-icm for client-retention-system -or- exo-icm for content creation -or- etc.*
 
 ## What's inside
 
@@ -45,4 +51,9 @@ Then ask your agent to "ICM this", "structure this for agents", or "build me a w
 - `assets/templates/`: blank starters a workspace copies.
 - `scripts/`: optional standard-library Python 3 that a workspace copies into `_tools/`. They check that links and input paths resolve, draw a workspace (or several) as one interactive graph, generate indexes, and check quotes against their sources. An agent without a shell can skip them.
 
-MIT licensed, like the protocol it serves.
+## Appenable notes for future exo-icm version
+
+- Always think from first principles.
+  Deconstruct it and find atomic truths [regardless of target], question most requirements heavily [regardless of who made, even if it was the CEO/Founder of this doc]. **Eliminate** *only* after you after the previous gate has been questioned -and- answered/kept/removed, that is when you eliminate. You should then **simplify** what's left so any process, system, task/set of task/sub-task, etc. becomes better. We then can accelerate/speed up; anything can be further sped up no matter the thing. Then automate last for best leverage.
+  
+- This should have a connection the Exo **SIM (Self-Improvement Memory)** so edge-cases/best practices/etc. better improves the creation of exo-icm outputs.
